@@ -1,7 +1,7 @@
 name: Update README
 on:
   push:
-    paths: ["progress.xlsx", "labs/**", "update_readme.py"]
+    paths: ["progress.csv", "labs/**", "update_readme.py"]
   workflow_dispatch:
 permissions:
   contents: write
