@@ -11,7 +11,7 @@ This repository records the labs I practise, the problems I break and fix, and w
 - Preparing against RHCSA, LFCS and LPIC-1 objectives
 
 <!-- AUTO:START -->
-_This section fills in after your first push._
+
 <!-- AUTO:END -->
 
 ## Repository layout
